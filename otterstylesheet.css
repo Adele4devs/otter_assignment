@@ -1,0 +1,52 @@
+/*outer black box design*/
+.outer-box{
+    background-color:black;
+    padding: 10px;
+    padding-left: 1px;
+    padding-right: 1px;
+    max-width: 40%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/*heading style*/
+.essayhead{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color:#FF1493;
+    max-width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: -30px; /* Negative margin to make it peek out */
+    position: relative; /* Ensures it can be adjusted relative to its normal position */
+    z-index: 1; /* Ensures it appears above other elements if necessary */
+    font-weight: 300px;
+    font-style: normal;
+    font-family: "Cal Sans", sans-serif;
+    font-size: 20px;
+    border-radius: 3px;
+    text-align: center;
+}
+
+/*make the whole design like a card*/
+.cardstyle{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin: 0 auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    max-width: 50%;
+    font-family: "Edu QLD Beginner", cursive;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+}
+
+.cardstyle, .outer-box{
+    overflow:visible;
+}
